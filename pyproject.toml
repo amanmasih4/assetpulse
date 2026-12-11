@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assetpulse"
+version = "1.0.0"
+description = "Agentless endpoint lifecycle analysis for Windows fleets, with IBM Maximo export"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Aman Masih"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["it-asset-management", "itam", "endpoint", "windows-11", "maximo", "lifecycle"]
+
+[project.scripts]
+assetpulse = "assetpulse.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["assetpulse"]

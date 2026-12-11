@@ -1,0 +1,7 @@
+{
+  "replacement_cost": 1350,
+  "refresh_age_years": 4,
+  "battery_replace_pct": 65,
+  "patch_critical_days": 60,
+  "min_memory_gb": 16
+}

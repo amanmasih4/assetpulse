@@ -1,0 +1,65 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "WS-OTT-1035",
+  "manufacturer": "Dell Inc.",
+  "model": "OptiPlex 7020 Micro",
+  "chassis": "Desktop",
+  "serial": "Y6DPFUL",
+  "bios_version": "1.17.0",
+  "bios_release_date": "2024-06-14T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26200",
+    "build": 26200,
+    "install_date": "2024-07-04T00:00:00Z",
+    "last_boot": "2026-11-27T08:00:00Z"
+  },
+  "cpu": {
+    "name": "14th Gen Intel(R) Core(TM) i5-14500T",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 8,
+  "disks": [
+    {
+      "model": "Samsung PM981 NVMe",
+      "serial": "9NUDAY7G",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_gb": 1024.0,
+      "health_status": "Healthy",
+      "wear_pct": 31,
+      "temperature_c": 46,
+      "power_on_hours": 5988,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 1023.0,
+      "free_gb": 409.2,
+      "bitlocker": "On",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": false
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": true,
+    "defender_signature_age_days": 2,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-12-03",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}

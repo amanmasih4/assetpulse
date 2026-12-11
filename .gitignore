@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+# real collected data and reports stay out of git (they contain serial numbers)
+data/
+report/
+out/

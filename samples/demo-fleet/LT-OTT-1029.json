@@ -1,0 +1,68 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "LT-OTT-1029",
+  "manufacturer": "LENOVO",
+  "model": "ThinkPad T480",
+  "chassis": "Laptop",
+  "serial": "HNJ7ULQE",
+  "bios_version": "1.30.0",
+  "bios_release_date": "2020-10-23T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26200",
+    "build": 26200,
+    "install_date": "2020-11-12T00:00:00Z",
+    "last_boot": "2026-12-11T08:00:00Z"
+  },
+  "cpu": {
+    "name": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 8,
+  "disks": [
+    {
+      "model": "ST500LM034-2GH17A",
+      "serial": "SLWT5KS8",
+      "media_type": "HDD",
+      "bus_type": "SATA",
+      "size_gb": 500.0,
+      "health_status": "Healthy",
+      "wear_pct": null,
+      "temperature_c": 46,
+      "power_on_hours": 10860,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 499.0,
+      "free_gb": 274.5,
+      "bitlocker": "On",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": true,
+    "design_mwh": 72000,
+    "full_charge_mwh": 31092,
+    "cycle_count": 1484
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": true,
+    "defender_signature_age_days": 1,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-11-21",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "LT-OTT-1004",
+  "manufacturer": "Dell Inc.",
+  "model": "Latitude 7440",
+  "chassis": "Laptop",
+  "serial": "7566VFK",
+  "bios_version": "1.7.0",
+  "bios_release_date": "2024-04-11T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 10 Pro",
+    "version": "10.0.19045",
+    "build": 19045,
+    "install_date": "2024-05-01T00:00:00Z",
+    "last_boot": "2026-10-31T08:00:00Z"
+  },
+  "cpu": {
+    "name": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 16,
+  "disks": [
+    {
+      "model": "Samsung PM981 NVMe",
+      "serial": "S6L9BP9Z",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_gb": 256.0,
+      "health_status": "Healthy",
+      "wear_pct": 29,
+      "temperature_c": 35,
+      "power_on_hours": 6392,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 255.0,
+      "free_gb": 140.2,
+      "bitlocker": "On",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": true,
+    "design_mwh": 57000,
+    "full_charge_mwh": 48235,
+    "cycle_count": 397
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": true,
+    "defender_signature_age_days": 1,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-02-28",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}

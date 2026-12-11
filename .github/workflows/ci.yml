@@ -1,0 +1,35 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e .[dev]
+      - run: pytest -q
+      - run: assetpulse demo -o fleet && assetpulse analyze fleet -o out --maximo
+
+  collector:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint collector
+        shell: pwsh
+        run: |
+          Install-Module PSScriptAnalyzer -Force -Scope CurrentUser
+          $issues = Invoke-ScriptAnalyzer -Path collector -Severity Error
+          $issues | Format-Table
+          if ($issues) { exit 1 }
+      - name: Run collector on the CI runner and analyze it
+        shell: pwsh
+        run: |
+          ./collector/Invoke-AssetPulse.ps1 -OutputPath data
+          pip install -e .
+          assetpulse analyze data -o out

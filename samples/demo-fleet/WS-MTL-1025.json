@@ -1,0 +1,65 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "WS-MTL-1025",
+  "manufacturer": "LENOVO",
+  "model": "ThinkCentre M720q",
+  "chassis": "Desktop",
+  "serial": "NEZ8M4SA",
+  "bios_version": "1.7.0",
+  "bios_release_date": "2021-10-15T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.22631",
+    "build": 22631,
+    "install_date": "2021-11-04T00:00:00Z",
+    "last_boot": "2026-12-08T08:00:00Z"
+  },
+  "cpu": {
+    "name": "Intel(R) Core(TM) i5-8500T CPU @ 2.10GHz",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 8,
+  "disks": [
+    {
+      "model": "Samsung PM981 NVMe",
+      "serial": "PCZXKCPS",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_gb": 1024.0,
+      "health_status": "Healthy",
+      "wear_pct": 74,
+      "temperature_c": 32,
+      "power_on_hours": 11750,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 1023.0,
+      "free_gb": 122.8,
+      "bitlocker": "On",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": false
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": true,
+    "defender_signature_age_days": 1,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-12-03",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}

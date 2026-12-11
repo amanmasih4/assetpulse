@@ -1,0 +1,68 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "LT-MTL-1013",
+  "manufacturer": "LENOVO",
+  "model": "ThinkPad E14 Gen 6",
+  "chassis": "Laptop",
+  "serial": "QFBCJZG0",
+  "bios_version": "1.30.0",
+  "bios_release_date": "2025-03-10T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26100",
+    "build": 26100,
+    "install_date": "2025-03-30T00:00:00Z",
+    "last_boot": "2026-12-11T08:00:00Z"
+  },
+  "cpu": {
+    "name": "AMD Ryzen 5 7535HS with Radeon Graphics",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 16,
+  "disks": [
+    {
+      "model": "Samsung PM981 NVMe",
+      "serial": "DBR7SA5E",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_gb": 1024.0,
+      "health_status": "Healthy",
+      "wear_pct": 22,
+      "temperature_c": 47,
+      "power_on_hours": 4680,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 1023.0,
+      "free_gb": 562.7,
+      "bitlocker": "Off",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": true,
+    "design_mwh": 47000,
+    "full_charge_mwh": 42896,
+    "cycle_count": 314
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": true,
+    "defender_signature_age_days": 0,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-08-03",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "LT-MTL-1014",
+  "manufacturer": "HP",
+  "model": "HP EliteBook 840 G9",
+  "chassis": "Laptop",
+  "serial": "KXSVJA6D7T",
+  "bios_version": "1.25.0",
+  "bios_release_date": "2022-03-30T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26100",
+    "build": 26100,
+    "install_date": "2022-04-19T00:00:00Z",
+    "last_boot": "2026-12-08T08:00:00Z"
+  },
+  "cpu": {
+    "name": "12th Gen Intel(R) Core(TM) i5-1245U",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 8,
+  "disks": [
+    {
+      "model": "Samsung PM981 NVMe",
+      "serial": "P7U9U555",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_gb": 256.0,
+      "health_status": "Healthy",
+      "wear_pct": 44,
+      "temperature_c": 34,
+      "power_on_hours": 13121,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 255.0,
+      "free_gb": 63.8,
+      "bitlocker": "On",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": true,
+    "design_mwh": 51000,
+    "full_charge_mwh": 33371,
+    "cycle_count": 969
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": false,
+    "defender_signature_age_days": 1,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-12-03",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}

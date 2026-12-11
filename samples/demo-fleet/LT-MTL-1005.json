@@ -1,0 +1,68 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "LT-MTL-1005",
+  "manufacturer": "Microsoft Corporation",
+  "model": "Surface Laptop 5",
+  "chassis": "Laptop",
+  "serial": "QN97YBBT",
+  "bios_version": "1.19.0",
+  "bios_release_date": "2024-04-23T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26200",
+    "build": 26200,
+    "install_date": "2024-05-13T00:00:00Z",
+    "last_boot": "2026-12-08T08:00:00Z"
+  },
+  "cpu": {
+    "name": "12th Gen Intel(R) Core(TM) i5-1235U",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 16,
+  "disks": [
+    {
+      "model": "Samsung PM981 NVMe",
+      "serial": "NY4YZFQG",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_gb": 512.0,
+      "health_status": "Healthy",
+      "wear_pct": 19,
+      "temperature_c": 38,
+      "power_on_hours": 5560,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 511.0,
+      "free_gb": 204.4,
+      "bitlocker": "On",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": true,
+    "design_mwh": 47400,
+    "full_charge_mwh": 35314,
+    "cycle_count": 678
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": true,
+    "defender_signature_age_days": 1,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-11-16",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "assetpulse/1",
+  "collected_at": "2026-12-11T14:00:00Z",
+  "hostname": "LT-MTL-1006",
+  "manufacturer": "Dell Inc.",
+  "model": "Latitude 5420",
+  "chassis": "Laptop",
+  "serial": "FLLJBK5",
+  "bios_version": "1.29.0",
+  "bios_release_date": "2022-12-09T00:00:00Z",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26100",
+    "build": 26100,
+    "install_date": "2022-12-29T00:00:00Z",
+    "last_boot": "2026-10-31T08:00:00Z"
+  },
+  "cpu": {
+    "name": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+    "cores": 4,
+    "threads": 8
+  },
+  "memory_gb": 16,
+  "disks": [
+    {
+      "model": "Samsung PM981 NVMe",
+      "serial": "6YKJBAG9",
+      "media_type": "SSD",
+      "bus_type": "NVMe",
+      "size_gb": 512.0,
+      "health_status": "Healthy",
+      "wear_pct": 36,
+      "temperature_c": 35,
+      "power_on_hours": 8267,
+      "read_errors": 0,
+      "write_errors": 0
+    }
+  ],
+  "volumes": [
+    {
+      "drive": "C:",
+      "size_gb": 511.0,
+      "free_gb": 61.3,
+      "bitlocker": "Off",
+      "is_system": true
+    }
+  ],
+  "battery": {
+    "present": true,
+    "design_mwh": 63000,
+    "full_charge_mwh": 38966,
+    "cycle_count": 586
+  },
+  "security": {
+    "tpm_present": true,
+    "tpm_version": "2.0",
+    "secure_boot": true,
+    "defender_enabled": true,
+    "defender_signature_age_days": 2,
+    "firewall_all_profiles": true
+  },
+  "patching": {
+    "last_hotfix_date": "2026-10-20",
+    "pending_reboot": false
+  },
+  "software": [],
+  "collection_errors": []
+}
