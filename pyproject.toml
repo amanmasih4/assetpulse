@@ -9,7 +9,7 @@ description = "Agentless endpoint lifecycle analysis for Windows fleets, with IB
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Aman Masih"}]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["it-asset-management", "itam", "endpoint", "windows-11", "maximo", "lifecycle"]
 

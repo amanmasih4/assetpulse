@@ -32,7 +32,7 @@ flowchart LR
 | Layer | Tech | Notes |
 |---|---|---|
 | Collector | PowerShell 5.1+ (CIM/WMI) | Local or remote over WinRM. Each section fails independently and is logged, never aborts the run. |
-| Analyzer | Python 3.9+, **standard library only** | No dependencies to approve or patch. Easy to run on a locked-down admin box. |
+| Analyzer | Python 3.10+, **standard library only** | No dependencies to approve or patch. Easy to run on a locked-down admin box. |
 | Report | Single self-contained HTML file | No CDN or external assets. Light/dark mode, search and tier filter. Safe to email. |
 | Integration | Maximo Integration Framework flat files | Asset master plus meter readings (health score, battery %, SSD wear %). |
 
@@ -149,7 +149,7 @@ pip install -e .[dev]
 pytest -q
 ```
 
-CI runs the Python tests on 3.9 and 3.12, lints the collector with PSScriptAnalyzer, and runs the collector for real on a Windows runner.
+CI runs the Python tests on 3.10 and 3.13, lints the collector with PSScriptAnalyzer, and runs the collector for real on a Windows runner.
 
 ## Roadmap
 
