@@ -1,6 +1,10 @@
-# AssetPulse
+[![AssetPulse](docs/banner.png)](https://amanmasih4.github.io/assetpulse/)
 
-**Agentless lifecycle intelligence for Windows laptop and desktop fleets, with IBM Maximo export.**
+[![CI](https://github.com/amanmasih4/assetpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/amanmasih4/assetpulse/actions/workflows/ci.yml)
+
+**Finds out which Windows laptops and desktops to keep, repair or replace, without installing anything on them. Exports to IBM Maximo.**
+
+**[Open the live demo](https://amanmasih4.github.io/assetpulse/)**: a sample report for 40 made-up devices. Click any row to see why it got its score.
 
 Most IT asset inventories answer *"what do we own?"*. AssetPulse answers the questions a hardware lifecycle team actually gets asked:
 
@@ -11,9 +15,9 @@ Most IT asset inventories answer *"what do we own?"*. AssetPulse answers the que
 
 It reads hardware telemetry that Windows already exposes, so nothing is installed on endpoints. It scores every device with rules you can trace, and it produces a dashboard that runs offline, plus flat files that load straight into **IBM Maximo** as asset records and condition-monitoring meter readings.
 
-![AssetPulse report](docs/report-overview.png)
+[![Device list with the reasons behind a score](docs/report-devices.png)](https://amanmasih4.github.io/assetpulse/)
 
-<sub>Report generated from the included synthetic 40-device fleet. Click any row to see the evidence behind its score.</sub>
+<sub>Every score comes with its reasons, the next step and the parts cost.</sub>
 
 ---
 
