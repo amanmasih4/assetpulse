@@ -6,6 +6,23 @@
 
 **[Open the live demo](https://amanmasih4.github.io/assetpulse/)**: a sample report for 40 made-up devices. Click any row to see why it got its score.
 
+## In plain words
+
+Think of a yearly checkup, but for a company's computers. A small script reads what Windows already knows about each PC: how worn the battery is, whether the disk is failing, whether updates and antivirus are on. Each PC starts at 100 points and loses points for every problem.
+
+Then it gives a simple answer for each one:
+
+- **Keep**: healthy, leave it alone.
+- **Remediate**: the hardware is fine, but a setting needs fixing, such as missing updates.
+- **Repair**: a cheap part solves it, such as a new battery.
+- **Refresh**: too old or too costly to fix, so replace it.
+
+**Why it matters:** without this, companies often replace computers by age alone. That throws out good laptops and misses newer ones that are about to fail. It also adds up the cost, so a manager can plan the budget.
+
+The [project notes](docs/NOTES.md) explain the terms and walk through two sample devices.
+
+## The details
+
 Most IT asset inventories answer *"what do we own?"*. AssetPulse answers the questions a hardware lifecycle team actually gets asked:
 
 - Which devices are wearing out, and how badly? (battery capacity fade, SSD write endurance, uncorrected disk errors)
